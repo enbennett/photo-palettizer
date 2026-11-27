@@ -1,0 +1,6 @@
+numpy
+pillow
+pillow-heif
+matplotlib
+scikit-image
+scikit-learn

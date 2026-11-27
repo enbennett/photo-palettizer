@@ -1,0 +1,12 @@
+# script outputs
+palette_output/
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# macOS
+.DS_Store
+# personal photos you test with (keep the repo to the curated examples)
+*.HEIC
+*.heic
